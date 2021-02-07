@@ -1,1 +1,1 @@
-- 2021-02-06 https://news.ycombinator.com/item?id=26049040 failed to gain traction. It all started with: https://stackoverflow.blog/2021/02/03/sequencing-your-dna-with-a-usb-dongle-and-open-source-code/#comment-1411921 a few days before.
+- 2021-02-06 https://news.ycombinator.com/item?id=26049040 failed to gain traction. It all started with: https://stackoverflow.blog/2021/02/03/sequencing-your-dna-with-a-usb-dongle-and-open-source-code/#comment-1411921 a few days before. Attempted to contact mech422 via https://github.com/mech422
